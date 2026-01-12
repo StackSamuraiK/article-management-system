@@ -1,0 +1,1 @@
+{"version":3,"file":"articleTypes.d.ts","sourceRoot":"","sources":["../../src/types/articleTypes.ts"],"names":[],"mappings":"AAAA,OAAO,GAAG,MAAM,KAAK,CAAC;AAEtB,eAAO,MAAM,mBAAmB;;;qBAG9B,CAAA;AAEF,eAAO,MAAM,mBAAmB;;;qBAG9B,CAAA;AAEF,MAAM,MAAM,kBAAkB,GAAG,GAAG,CAAC,KAAK,CAAC,OAAO,mBAAmB,CAAC,CAAC;AACvE,MAAM,MAAM,kBAAkB,GAAG,GAAG,CAAC,KAAK,CAAC,OAAO,mBAAmB,CAAC,CAAC"}

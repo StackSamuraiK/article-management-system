@@ -1,0 +1,1 @@
+{"root":["./src/index.ts","./src/migrate.ts","./src/db/db.ts","./src/middleware/auth.ts","./src/routes/article.ts","./src/routes/user.ts","./src/types/articletypes.ts","./src/types/usertypes.ts"],"version":"5.9.3"}
